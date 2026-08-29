@@ -1,0 +1,5 @@
+MICROLEZIONE DEMO — MANUTENZIONE PREVENTIVA
+
+Audio sintetico. Nessuna voce o informazione reale.
+
+Quando prepariamo un piano di manutenzione preventiva, partiamo dal manuale della macchina e dallo storico dei guasti. Per ogni componente annotiamo il controllo da eseguire, la frequenza, lo strumento necessario e il criterio di accettazione. Un controllo non è completo se manca l'esito. Scrivere soltanto “controllato” non basta: bisogna indicare che cosa si è osservato e se il valore rientra nel limite previsto. Se il limite non è disponibile, il punto resta aperto e si verifica sul manuale. Alla fine assegniamo una priorità: fermo immediato in presenza di un rischio, intervento programmato quando osserviamo un degrado, monitoraggio quando lo scostamento è minore. La scheda deve permettere a un altro tecnico di ricostruire che cosa è stato fatto.
